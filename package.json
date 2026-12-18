@@ -167,5 +167,8 @@
     "README.md",
     "LICENSE",
     "CHANGELOG.md"
-  ]
+  ],
+  "overrides": {
+    "vite": "8.2.6"
+  }
 }
